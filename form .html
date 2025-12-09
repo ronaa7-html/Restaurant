@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    
+    <title>HEKAYA</title>
+    <style>
+       
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+                       
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            color: #333;
+            margin: 0;
+            padding: 0;
+            height: 100%;
+            width: 100%;
+             background-image: url('images/wood.jpg');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+        
+        /* Form container */
+        .design {
+            background: #FFFAF0;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+            width: 100%;
+            max-width: 400px;
+            text-align: center;
+            z-index: 20;
+        }
+        
+        /* Heading */
+        h1 {
+            margin-bottom: 30px;
+            font-size: 2rem;
+            color: #4a4a4a;
+        }
+        
+        /* Form elements */
+        form {
+            margin-bottom: 20px;
+        }
+        
+        label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 600;
+            text-align: left;
+        }
+        
+        input[type="text"],
+        input[type="email"],
+        textarea {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            font-size: 1rem;
+            transition: border-color 0.3s ease;
+            resize: vertical; /* For textarea */
+        }
+        
+        input[type="text"]:focus,
+        input[type="email"]:focus,
+        textarea:focus {
+            outline: none;
+                    
+        }
+        
+        textarea {
+            min-height: 100px;
+        }
+        
+        /* Submit button */
+        input[type="submit"] {
+            width: 100%;
+            padding: 12px;
+                    background: #5b4739; ;
+            color: #fff;
+            border: none;
+            border-radius: 5px;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+            margin-top: 20px;
+        }
+        
+        input[type="submit"]:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+        }
+      
+        
+           </style>
+</head>
+<body>
+ 
+    <div class="design">
+        <h1>Welcome</h1>
+        <form action="/submit" method="post">
+            <label for="username">Username</label>
+            <input id="username" type="text" maxlength="15" placeholder="Enter your username" required>
+                        <label for="email">Email</label>
+            <input id="email"  type="email" maxlength="254" placeholder="Enter your email" required>
+                     <label for="question">Your Question</label>
+            <textarea id="question"  placeholder="Ask your question here..." required></textarea>
+            
+            <input type="submit" value="Send">
+                    </form>
+    </div>
+    
+
+
+</body>
+</html>
+

@@ -1,0 +1,119 @@
+body{
+    background-color: #f0e2bf;
+    margin: 0;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;   
+}
+.header{
+    background-color: black;
+  align-content: center;
+  padding: 0  ;
+
+}
+.h1{
+    color: aliceblue;
+  text-align: center;
+  font-size: 50px;  
+}
+.H{
+  font-size: 80px;
+  color: brown;
+}
+.link{
+    text-align: center;
+    padding: 10px;
+    background: linear-gradient(to right, #ad9a81, #725b3c);
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+}
+.link a{
+    color: rgb(252, 250, 248);
+    padding: 0 20px;
+    text-decoration: none;
+    border-radius: 20px;
+   
+}
+.link a:hover{
+    color: rgb(250, 243, 243);
+    background-color: rgb(164, 142, 102);
+
+}
+
+.img{
+  width:100% ;
+  height: 600px;
+  border-radius: 0 0 20px;
+    }
+.img-text{
+  position: absolute;
+  top: 60%;
+  left:5%;
+  z-index: 20px;
+  padding: 50px;
+  color: aliceblue;
+  border-radius: 20px;
+  background-color: rgba(0, 0, 0, 0.6); 
+  
+}
+.img-text button{
+    background-color: rgb(148, 50, 50);
+    color: black;
+    padding: 12px 25px;
+    border-radius: 10px;
+   border: 0;
+}
+.img-text button:hover{
+    background-color: rgb(161, 74, 74);
+}
+/*mawada*/.ll{
+    background-color:#f0e2bf;
+      text-align: center;
+}
+.MM{
+    color: #844b19;
+    font-family: Arial, Helvetica, sans-serif;
+   
+}
+.img2{
+
+    padding: 20px;
+    display: block;
+    height: 350px;
+    border-radius: 20px;
+}
+
+.footer {
+    background: linear-gradient(to right, #ad9a81, #725b3c);
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+    border-radius: 20px;
+    margin-top: 40px;
+}
+
+.footer .title {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.footer .desc {
+    font-size: 16px;
+    margin-bottom: 20px;
+    line-height: 1.7;
+}
+
+.footer .social a {
+    color: white;
+    margin: 0 10px;
+    text-decoration: none;
+    font-size: 17px;
+    font-weight: bold;
+}
+
+.footer .copy {
+    margin-top: 25px;
+    font-size: 14px;
+    opacity: 0.8;
+}
